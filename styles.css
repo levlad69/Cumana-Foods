@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.hero {
+    background: linear-gradient(90deg, #3d3ae3, #00b3ff);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.productos-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #00bbff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #438dd6;
+}
+
+.resenas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.resena {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.contacto {
+    padding: 20px;
+    text-align: center;
+}
+
+.media-container, .video-container {
+    text-align: center;
+    margin: 20px;
+}
+.img-01 {
+    width: 250px;
+    height: 250px;
+    border-radius: 25px;
+}

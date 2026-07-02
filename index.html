@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cumana Foods | Tienda online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Bienvenidos a "Cumaná Foods"</h1>
+</header>
+
+<main>
+    <!-- PRODUCTOS -->
+    <section id="productos" class="productos-container">
+        <div class="card">
+            <h3>Tequeños</h3>
+            <p>$6000</p>
+            <button class="agregar" data-producto="Tequeños" data-precio="6000">Agregar</button>
+        </div>
+        <div class="card">
+            <h3>Mini Empanadas</h3>
+            <p>$4500</p>
+            <button class="agregar" data-producto="Mini Empanadas" data-precio="4500">Agregar</button>
+        </div>
+        <div class="card">
+            <h3>Tabla Venezolana</h3>
+            <p>$12000</p>
+            <button class="agregar" data-producto="Tabla Venezolana" data-precio="12000">Agregar</button>
+        </div>
+    </section>
+    <!-- CARRITO -->
+    <section id="carrito">
+        <h2>Carrito de compras</h2>
+        <ul id="lista-carrito"></ul>
+        <h3>Total: $<span id="total">0</span></h3>
+        <button id="comprar">Finalizar compra</button>
+        <button id="vaciar">Vaciar carrito</button>
+    </section>
+    <!-- RESEÑAS -->
+    <section id="resenas" class="resenas-grid">
+        <div class="resena">Pedidos Ya</div>
+        <div class="resena">Rappi</div>
+        <div class="resena">Mercado Delivery</div>
+        <div class="resena">Uber Eats</div>
+    </section>
+    <!-- CONTACTO -->
+    <section class="contacto">
+        <h2>Contáctanos</h2>
+        <form id="form-contacto">
+            <input type="text" placeholder="Tu nombre" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <!-- GALERÍA -->
+    <section id="inicio">
+        <h2>Nuestra Galería</h2>
+        <div class="media-container">
+            <img src="foto2.jpeg" class="img-01"alt="Comida venezolana">
+        </div>
+        <div class="video-container">
+            <video width="360" height="460" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
